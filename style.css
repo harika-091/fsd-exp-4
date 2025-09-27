@@ -1,0 +1,28 @@
+
+p { color: blue; }                
+#unique { color: red; }             
+.highlight { background: yellow; }  
+h1, h2 { text-decoration: underline; }  
+* { font-family: Arial; }           
+
+
+div p { color: green; }            
+div > p { font-weight: bold; }      
+h2 + p { color: orange; }          
+h2 ~ p { font-style: italic; }      
+
+
+a:hover { color: red; }            
+li:first-child { color: purple; }   
+li:last-child { color: teal; }     
+input:focus { border: 2px solid red; }  
+
+
+p::first-line { font-weight: bold; }   
+p::first-letter { font-size: 24px; }   
+ 
+
+
+input[type="text"] { background: lightyellow; }
+a[target="_blank"] { color: darkgreen; }
+img[alt] { border: 2px solid blue; }
